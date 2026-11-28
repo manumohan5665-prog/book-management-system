@@ -111,6 +111,6 @@ Never upload your `.env` file or expose database credentials and JWT secrets.
 
 Manu Mohandas
 
-GitHub: https://github.com/manumohan5665-prog
+GitHub: https://github.com/manumohan5665-prog/book-management-system.git
 
 LinkedIn: https://linkedin.com/in/manu-mohandas-dev
