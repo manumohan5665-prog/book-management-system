@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "https://book-management-api-watk.onrender.com/api",
+    baseURL: "https://book-management-system-x14c.onrender.com/api",
     headers: {
         "Content-Type": "application/json",
     },
